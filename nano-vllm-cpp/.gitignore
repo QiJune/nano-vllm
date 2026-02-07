@@ -1,0 +1,29 @@
+# Build directories
+build/
+cmake-build-*/
+
+# Compiled files
+*.o
+*.so
+*.a
+*.dylib
+*.dll
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python (for tokenizer wrapper)
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Third-party downloads
+third_party/nlohmann/
+
+# Test outputs
+*.log
